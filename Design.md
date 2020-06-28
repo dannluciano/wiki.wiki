@@ -4,3 +4,9 @@
 * 🎨 [Picular - The color of anything](https://picular.co/)
 * 📱 [Printable Grids for Design Wireframing](https://sneakpeekit.com/)
 * 👁 [Contrast Checker](https://contrastchecker.com/)
+
+## Paletas de cores
+
+* 🔗 [https://coolors.co/](https://coolors.co/)
+* 🔗 [https://colors.muz.li/](https://colors.muz.li/)
+* 🔗 [https://color.adobe.com/pt/create](https://color.adobe.com/pt/create)
