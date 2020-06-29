@@ -22,3 +22,7 @@
 
 * 🔗 [Colors](https://colors.lol/)
 * 🔗 [Principles](https://principles.design/)
+
+## Performance
+
+* 🔗 [Carregamento rápido](https://web.dev/fast/)
