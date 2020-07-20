@@ -10,3 +10,8 @@
 * 🔗 [https://coolors.co/](https://coolors.co/)
 * 🔗 [https://colors.muz.li/](https://colors.muz.li/)
 * 🔗 [https://color.adobe.com/pt/create](https://color.adobe.com/pt/create)
+
+## Icones
+
+* :link: [Tabler Icons](https://tablericons.com/)
+* :link: [Font Awesome](https://fontawesome.com/)
