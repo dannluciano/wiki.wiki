@@ -15,3 +15,8 @@
 
 * :link: [Tabler Icons](https://tablericons.com/)
 * :link: [Font Awesome](https://fontawesome.com/)
+
+## Imagens
+
+* :national_park: [unsplash](https://unsplash.com/)
+* :national_park: [giphy](https://giphy.com/)
