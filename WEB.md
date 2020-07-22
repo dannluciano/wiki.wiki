@@ -3,26 +3,43 @@
 ## Client Side
 
 ### Visão Geral
+
 * 📖 [Apostila da Caelum](https://www.caelum.com.br/apostila-html-css-javascript/)
 * 🎥 [Curso da Khan Academy](https://pt.khanacademy.org/computing/computer-programming)
 
+### CSS
+
+#### Flex Box
+
+* :link: [Flexbox Froggy](https://flexboxfroggy.com/)
+
+#### Grid Box
+
+* :link: [Grid Garden](https://cssgridgarden.com/)
+
+#### CSS Functions
+
+* :link: [CSS-Tricks - CSS Functions](https://css-tricks.com/complete-guide-to-css-functions/)
+
 ### JavaScript
+
 * 📖 [JavaScript Eloquente](http://braziljs.github.io/eloquente-javascript/)
 * 🔗 [Documentação 'Oficial'](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
-## DOM:
+### DOM:
 
 * 🔗 https://htmldom.dev/
 
-## Layout:
+### Layout:
 
 * 🔗 [CSS Layout](https://csslayout.io/patterns/)
+* :link: [1 Line Layouts](https://1linelayouts.glitch.me/)
 
-## Cores:
+### Cores:
 
 * 🔗 [Colors](https://colors.lol/)
 * 🔗 [Principles](https://principles.design/)
 
-## Performance
+### Performance
 
 * 🔗 [Carregamento rápido](https://web.dev/fast/)
