@@ -45,3 +45,7 @@
 ### Performance
 
 * 🔗 [Carregamento rápido](https://web.dev/fast/)
+
+### Editores
+
+* :link: [Slingcode](https://slingcode.net/)
