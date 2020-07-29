@@ -21,6 +21,8 @@
 
 * :link: [CSS-Tricks - CSS Functions](https://css-tricks.com/complete-guide-to-css-functions/)
 
+* :link: [Centering CSS Complete Guide]https://css-tricks.com/centering-css-complete-guide/)
+
 ### JavaScript
 
 * 📖 [JavaScript Eloquente](http://braziljs.github.io/eloquente-javascript/)
