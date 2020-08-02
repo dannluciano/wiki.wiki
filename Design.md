@@ -15,6 +15,8 @@
 
 * :link: [Tabler Icons](https://tablericons.com/)
 * :link: [Font Awesome](https://fontawesome.com/)
+* :link: [Feather Icons](https://feathericons.com/)
+* :link: [Ionicons](https://ionicons.com/)
 
 ## Imagens
 
