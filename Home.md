@@ -1,6 +1,9 @@
 Welcome to the wiki!
 
+# Emprego, Salario, CLT, PJ
+
 * :link: [A classe média é um jogo de autoestima](https://medium.com/startup-da-real/a-classe-m%C3%A9dia-%C3%A9-um-jogo-de-autoestima-ff96ac1dd967)
+* :link: [Devs Salarios e a Comunidade](https://www.marcelustrojahn.com/pt/2020/07/devs-salarios-e-a-comunidade/)
 
 # Inspirações ou Ideias de APlicativos
 
