@@ -7,3 +7,7 @@
 # Segurança e Desenvolvimento
 
 * :link: [Guia Foca Segurança](https://guiafoca.org/guiaonline/seguranca/)
+
+# Malwares
+
+* :link: [Python Malware On The Rise](https://www.cyborgsecurity.com/python-malware-on-the-rise/)
