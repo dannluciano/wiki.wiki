@@ -49,3 +49,7 @@
 ### Editores
 
 * :link: [Slingcode](https://slingcode.net/)
+
+### Próximo Passo
+
+* :link: [ Cook websites based on your needs](https://marinaaisa.com/blog/cook-websites-based-on-your-needs/)
