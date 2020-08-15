@@ -23,6 +23,7 @@
 * :link: [Font Awesome](https://fontawesome.com/)
 * :link: [Feather Icons](https://feathericons.com/)
 * :link: [Ionicons](https://ionicons.com/)
+* :link: [SystemUIcons](https://systemuicons.com/)
 
 ## Imagens
 
