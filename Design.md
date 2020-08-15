@@ -10,6 +10,7 @@
 ## Inspirações
 
 * :link: [UpLabs](https://www.uplabs.com/)
+* 🔗 [Dribbble](https://dribbble.com/)
 
 ## Paletas de cores
 
@@ -33,3 +34,7 @@
 ## Vetores de imagens open-source
 
 * 🖼️ [unDraw](https://undraw.co/illustrations)
+
+## Gerador de imagem de código + terminal
+
+* 🔗 [Carbon](https://carbon.now.sh/)
