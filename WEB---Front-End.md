@@ -16,12 +16,13 @@
 #### Grid Box
 
 * :link: [Grid Garden](https://cssgridgarden.com/)
+* :link: [GRID: A simple visual cheatsheet for CSS Grid Layout](http://grid.malven.co/)
 
 #### CSS Functions
 
 * :link: [CSS-Tricks - CSS Functions](https://css-tricks.com/complete-guide-to-css-functions/)
 
-* :link: [Centering CSS Complete Guide]https://css-tricks.com/centering-css-complete-guide/)
+* :link: [Centering CSS Complete Guide](https://css-tricks.com/centering-css-complete-guide/)
 
 ### JavaScript
 
@@ -36,6 +37,7 @@
 
 * 🔗 [CSS Layout](https://csslayout.io/patterns/)
 * :link: [1 Line Layouts](https://1linelayouts.glitch.me/)
+
 
 ### Cores:
 
