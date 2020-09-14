@@ -7,7 +7,13 @@
 * 📖 [Apostila da Caelum](https://www.caelum.com.br/apostila-html-css-javascript/)
 * 🎥 [Curso da Khan Academy](https://pt.khanacademy.org/computing/computer-programming)
 
+### HTML
+
+* :link: [MarkSheet](https://marksheet.io/)
+
 ### CSS
+
+* :link: [CSSReference.io](https://cssreference.io/)
 
 #### Flex Box
 
@@ -54,4 +60,5 @@
 
 ### Próximo Passo
 
-* :link: [ Cook websites based on your needs](https://marinaaisa.com/blog/cook-websites-based-on-your-needs/)
+* :link: [Web design in 4 minutes](https://jgthms.com/web-design-in-4-minutes/)
+* :link: [Cook websites based on your needs](https://marinaaisa.com/blog/cook-websites-based-on-your-needs/)
