@@ -1,5 +1,3 @@
-# Design
-
 ## Ferramentas
 
 * 🧮 [Figma: the collaborative interface design tool.](https://www.figma.com/)
@@ -25,6 +23,7 @@
 * :link: [Feather Icons](https://feathericons.com/)
 * :link: [Ionicons](https://ionicons.com/)
 * :link: [SystemUIcons](https://systemuicons.com/)
+* :link: [Mono Icons](https://icons.mono.company/)
 
 ## Imagens
 
