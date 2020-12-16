@@ -34,6 +34,7 @@
 
 * 📖 [JavaScript Eloquente](http://braziljs.github.io/eloquente-javascript/)
 * 🔗 [Documentação 'Oficial'](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+* 🔗 [JavaScript Info](https://javascript.info/)
 
 ### DOM:
 
