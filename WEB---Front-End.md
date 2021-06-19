@@ -1,9 +1,12 @@
 # Programação para Web
 
+* 🔗 [Evolução da Web](https://www.evolutionoftheweb.com/static)
+
 ## Client Side
 
 ### Visão Geral
 
+* 📖 [MDN](https://developer.mozilla.org/pt-BR/docs/Learn)
 * 📖 [Apostila da Caelum](https://www.caelum.com.br/apostila-html-css-javascript/)
 * 🎥 [Curso da Khan Academy](https://pt.khanacademy.org/computing/computer-programming)
 
@@ -35,6 +38,7 @@
 * 📖 [JavaScript Eloquente](http://braziljs.github.io/eloquente-javascript/)
 * 🔗 [Documentação 'Oficial'](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 * 🔗 [JavaScript Info](https://javascript.info/)
+* 📖 [WesBos JavaScript Notes & Reference](https://wesbos.com/javascript)
 
 ### DOM:
 
@@ -45,11 +49,20 @@
 * 🔗 [CSS Layout](https://csslayout.io/patterns/)
 * :link: [1 Line Layouts](https://1linelayouts.glitch.me/)
 
-
 ### Cores:
 
 * 🔗 [Colors](https://colors.lol/)
 * 🔗 [Principles](https://principles.design/)
+
+#### Dark-Mode:
+
+* 🔗 [lea.verou](https://lea.verou.me/2021/03/inverted-lightness-variables/)
+* 🔗 [css-tricks](https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/)
+* 🔗 [dev.to](https://dev.to/ananyaneogi/create-a-dark-light-mode-switch-with-css-variables-34l8)
+
+### Debug
+
+* 🔗 [DevTools Debugging Tips And Shortcuts (Chrome, Firefox, Edge)](https://www.smashingmagazine.com/2021/02/useful-chrome-firefox-devtools-tips-shortcuts/)
 
 ### Performance
 
