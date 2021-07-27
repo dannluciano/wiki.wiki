@@ -7,3 +7,4 @@
 # Django avançado
 
 * 🔗 [The Django Speed Handbook: making a Django app faster](https://openfolder.sh/django-faster-speed-tutorial)
+* 🔗 [Django for Startup Founders: A better software architecture for SaaS startups and consumer apps](https://alexkrupp.typepad.com/sensemaking/2021/06/django-for-startup-founders-a-better-software-architecture-for-saas-startups-and-consumer-apps.html)
