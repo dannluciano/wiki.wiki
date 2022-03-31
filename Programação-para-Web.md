@@ -55,6 +55,9 @@
 * 🔗 [Colors](https://colors.lol/)
 * 🔗 [Principles](https://principles.design/)
 
+### Icons:
+* 🔗 [Definitive edition of "How to Favicon in 2021"](https://dev.to/masakudamatsu/favicon-nightmare-how-to-maintain-sanity-3al7)
+
 #### Dark-Mode:
 
 * 🔗 [lea.verou](https://lea.verou.me/2021/03/inverted-lightness-variables/)
