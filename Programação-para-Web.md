@@ -3,6 +3,10 @@
 * 🔗 [Evolução da Web](https://www.evolutionoftheweb.com/static)
 * :link: [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
+## DNS
+
+* :link: [Mess With DNS](https://messwithdns.net/)
+
 ## Client Side
 
 ### Visão Geral
