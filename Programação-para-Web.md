@@ -52,7 +52,10 @@
 ### Layout:
 
 * 🔗 [CSS Layout](https://csslayout.io/patterns/)
-* :link: [1 Line Layouts](https://1linelayouts.glitch.me/)
+* 🔗  [1 Line Layouts](https://1linelayouts.glitch.me/)
+
+### Fonts:
+* 🔗 [All you need is 5 fonts](https://betterwebtype.com/articles/2021/06/07/all-you-need-is-5-fonts/)
 
 ### Cores:
 
