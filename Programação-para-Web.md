@@ -25,12 +25,21 @@
 
 #### Flex Box
 
-* :link: [Flexbox Froggy](https://flexboxfroggy.com/)
+* 🔗 [MDN CSS Layout: Flex](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
+* 🔗 [CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* 🔗 [CSS Flexbox Cheatsheet](https://flexboxsheet.com/)
+* 🔗 [WebDev: Flexbox](https://web.dev/learn/css/flexbox/)
+* 🔗  [Flexbox Froggy](https://flexboxfroggy.com/)
 
 #### Grid Box
 
-* :link: [Grid Garden](https://cssgridgarden.com/)
-* :link: [GRID: A simple visual cheatsheet for CSS Grid Layout](http://grid.malven.co/)
+* 🔗 [MDN CSS Layout: Grids](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids)
+* 🔗 [Grid By Example](https://gridbyexample.com/)
+* 🔗 [CSS Tricks](https://css-tricks.com/snippets/css/complete-guide-grid/)
+* 🔗 [Learn CSS Grid](https://learncssgrid.com/)
+* 🔗 [WebDev: Grid](https://web.dev/learn/css/grid/)
+* 🔗 [GRID: A simple visual cheatsheet for CSS Grid Layout](http://grid.malven.co/)
+* 🔗 [Grid Garden](https://cssgridgarden.com/)
 
 #### CSS Functions
 
@@ -52,10 +61,11 @@
 ### Layout:
 
 * 🔗 [CSS Layout](https://csslayout.io/patterns/)
-* 🔗  [1 Line Layouts](https://1linelayouts.glitch.me/)
+* 🔗 [1 Line Layouts](https://1linelayouts.glitch.me/)
 
 ### Fonts:
 * 🔗 [All you need is 5 fonts](https://betterwebtype.com/articles/2021/06/07/all-you-need-is-5-fonts/)
+* 🔗 [System font stack](https://systemfontstack.com/)
 
 ### Cores:
 
