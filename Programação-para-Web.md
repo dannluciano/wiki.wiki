@@ -75,6 +75,7 @@
 ### Icons:
 * 🔗 [Definitive edition of "How to Favicon in 2021"](https://dev.to/masakudamatsu/favicon-nightmare-how-to-maintain-sanity-3al7)
 * 🔗 [iconoir](https://iconoir.com/)
+* 🔗 [feather](https://feathericons.com/)
 
 #### Dark-Mode:
 
