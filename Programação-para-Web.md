@@ -66,6 +66,7 @@
 ### Fonts:
 * 🔗 [All you need is 5 fonts](https://betterwebtype.com/articles/2021/06/07/all-you-need-is-5-fonts/)
 * 🔗 [System font stack](https://systemfontstack.com/)
+* 🔗 [Modern Font Stacks](https://modernfontstacks.com/)
 
 ### Cores:
 
