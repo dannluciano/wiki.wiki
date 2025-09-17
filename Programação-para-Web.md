@@ -47,6 +47,8 @@
 
 * :link: [Centering CSS Complete Guide](https://css-tricks.com/centering-css-complete-guide/)
 
+* :link: [Corner Shape](https://www.corner-shape.com/)
+
 ### JavaScript
 
 * 📖 [JavaScript Eloquente](http://braziljs.github.io/eloquente-javascript/)
